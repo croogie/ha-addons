@@ -6,6 +6,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [ 3.7.4 ] - 2026-12-22
+
+ Bump n8n to 3.7.4
+
+
 ## [ 3.6.8 ] - 2026-12-18
 
  Bump n8n to 3.6.8
